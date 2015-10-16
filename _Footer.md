@@ -1,0 +1,1 @@
+[OUR VISION STATEMENT](https://github.com/cs262G-TeamGr8/Client/wiki/Vision-Statment)
