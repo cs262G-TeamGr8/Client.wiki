@@ -7,3 +7,5 @@ To see our Domain Model: [Click Here](https://github.com/cs262G-TeamGr8/Client/w
 To see our User Interface Model: [Click Here](https://github.com/cs262G-TeamGr8/Client/wiki/User-Interface-Model)
 
 These models are of course subject to change, but that is the beauty of it!
+<br/>
+If you would like to know more about our vision as a company, view our [vision statement](https://github.com/cs262G-TeamGr8/Client/wiki/Vision-Statment).
