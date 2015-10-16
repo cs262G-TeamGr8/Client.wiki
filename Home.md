@@ -4,6 +4,6 @@ Calvin College Intramurals is a vital student organization that gives students o
 <br/><br/>
 To see our Domain Model: Click Here
 
-To see our User Interface Model: Click Here
+To see our User Interface Model: [Click Here](https://github.com/cs262G-TeamGr8/Client/wiki/User-Interface-Model)
 
 These models are of course subject to change, but that is the beauty of it!
