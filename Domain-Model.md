@@ -2,4 +2,4 @@
 <br/>
 Here is our Domain Model, using class diagramming documentation. The class show rudimentary functions and relational lines.
 <br/>
-![Domain Model](https://trello-attachments.s3.amazonaws.com/560ee2319d42b218db2052b9/717x960/f6f33373d7cfc4b4ac2bd575712941b8/12067812_10153238385743546_155851278_n(1).jpg)
+![Domain Model](https://trello-attachments.s3.amazonaws.com/563cf0b175e06088d906eac9/2592x1936/7f0b877a6e8cfe5502c0055b9fa26a94/IMG_2609.JPG)
