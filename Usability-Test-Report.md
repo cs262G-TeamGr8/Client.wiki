@@ -1,4 +1,4 @@
-## Usability Test Report
+# Usability Test Report
 
 The main features that were tested for our Intramural Site include homepage functionality, signing up, looking at the teams joined, checking out different leagues, and viewing the standings of the leagues. 
 
